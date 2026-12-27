@@ -1,37 +1,31 @@
 # Jayarami Reddy Pullareddy
 
-SAP S/4HANA Finance · Record to Report (R2R) · Enterprise finance transformation · AI in accounting
-
 I have 20 years of experience in SAP Finance, including financial accounting, controlling, project systems and treasury. I currently work as a Solution Delivery Manager II, Record to Report, at ADM.
 
-My independent research focuses on using AI to support financial decisions while keeping accounting controls explainable, reviewable and traceable.
+My independent research focuses on AI-driven financial automation, accounting controls, financial accuracy and auditability.
 
-[Professional website](https://jayarami-reddy-pullareddy.github.io/) · [ORCID](https://orcid.org/0009-0000-7958-3736) · [LinkedIn](https://www.linkedin.com/in/jayarami-reddy-pullareddy)
+## What I work on
 
-## Areas of focus
+- **SAP S/4HANA Finance:** Record to Report, financial close, product costing, controlling, project systems and treasury.
+- **AI and financial governance:** Agentic AI, machine learning, financial validation and risk-based controls.
+- **Reproducible research:** Synthetic datasets, financial benchmarks and experimental validation.
 
-- SAP S/4HANA Finance, FI/CO, Project System and Treasury
-- Financial close, reconciliation and journal-entry validation
-- Product and material costing, financial reporting and accounting controls
-- Governed AI, risk-based review and auditable financial automation
-- Reproducible research using synthetic financial data
+## Research
 
-## Selected research
+My research and scholarly contributions are available on [ORCID](https://orcid.org/0009-0000-7958-3736).
 
-| Research preprint | Link |
-| --- | --- |
-| Intelligent Financial Posting Framework (IFPF): A Unified AI/ML Framework for Autonomous Journal Validation Across Enterprise ERP Systems | [Zenodo DOI](https://doi.org/10.5281/zenodo.19208727) |
-| A Governed Ledger Determination Framework for Operational Transactions in SAP S/4HANA | [Zenodo DOI](https://doi.org/10.5281/zenodo.21609998) |
-| A Unified Multi-GAAP Modern Accounting Framework Across Enterprise ERP Systems | [Zenodo DOI](https://doi.org/10.5281/zenodo.19475633) |
-| Autonomous Financial Close: An AI-Driven Continuous Accounting Framework for Enterprise Systems | [Zenodo DOI](https://doi.org/10.5281/zenodo.19210962) |
+## Books and technical review
 
-These are preprints, not peer-reviewed journal publications. See [ORCID](https://orcid.org/0009-0000-7958-3736) for my research record.
+- [Reinventing Enterprise with SAP Business AI](https://doi.org/10.1007/979-8-8688-2685-6), Apress, Springer Nature, 2026. Technical reviewer.
+- [Learning Spring Boot 4, Fourth Edition](https://www.packtpub.com/en-us/product/learning-spring-boot-4-9781807427108), Packt Publishing, 2026. Technical reviewer.
 
-## Technical book reviews
+## Judging
 
-- [Reinventing Enterprise with SAP Business AI](https://doi.org/10.1007/979-8-8688-2685-6), Apress / Springer Nature, 2026. Technical reviewer.
-- [Learning Spring Boot 4, Fourth Edition](https://www.packtpub.com/en-us/product/learning-spring-boot-4-9781807427108), Packt, 2026. Technical reviewer.
+- Judge, Technovation Girls 2026 (Gold Certificate of Recognition).
+- [Judge, 2026 Globee Awards for Business](https://credential.globeeawards.com/8f145d83-18ba-4c72-aac9-d8be617e8a9e).
 
-## Research principles
+## Research code
 
-I focus on clearly stated assumptions, reproducible experiments, careful validation and transparent limitations. Independent research does not use confidential employer data. The views expressed here are my own.
+Research repositories will be made public subject to journal publication policies. All benchmarks use synthetic data without confidential company or customer information.
+
+[ORCID](https://orcid.org/0009-0000-7958-3736) | [Website](https://jayarami-reddy-pullareddy.github.io/) | [LinkedIn](https://www.linkedin.com/in/jayarami-reddy-pullareddy)
